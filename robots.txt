@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://success987.github.io/Success-Portfolio/sitemap.xml
